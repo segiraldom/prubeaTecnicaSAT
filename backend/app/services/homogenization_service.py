@@ -41,3 +41,21 @@ def find_next_record(target_time, records):
                 next_record = record
 
     return next_record
+
+# Calcula la diferencia en minutos entre dos fechas
+def minutes_difference(date1, date2):
+    return abs((date1 - date2).total_seconds()/60)
+
+# Interpola el valor de una variable en un tiempo objetivo usando dos registros conocidos
+def interpolate(target_time, prev_record, next_record, variable):
+
+    t = target_time.timestamp()
+    t1 = prev_record["datetime"].timestamp()
+    t2 = next_record["datetime"].timestamp()
+
+    v1 = prev_record[variable]
+    v2 = next_record[variable]
+
+    result = v1 + ((t - t1) / (t2 - t1)) * (v2 - v1)
+
+    return round(result, 2)
