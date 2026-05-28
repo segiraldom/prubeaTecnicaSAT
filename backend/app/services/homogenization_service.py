@@ -77,3 +77,26 @@ def apply_rules(target_time, prev_record, next_record, variable):
         return next_record[variable]
     
     return "ND"
+
+def homegenize_data(records, variables):
+    
+    results = []
+
+    intervals = generate_5min_intervals(records)
+
+    for target_time in intervals:
+
+        prev_record = find_previus_record(target_time, records)
+        next_record = find_next_record(target_time, records)
+
+        new_record = {"datetime": target_time}
+
+        for variable in variables:
+            
+            value = apply_rules(target_time, prev_record, next_record, variable)
+
+            new_record[variable] = value
+
+        results.append(new_record)
+    
+    return results
