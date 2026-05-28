@@ -1,11 +1,15 @@
 from datetime import datetime, timedelta
 
+NON_INTERPOLABLE_VARIABLES = ["dir_rosa"]
+
 def generate_5min_intervals(records):
 
     start = min(r["datetime"] for r in records)
     end = max(r["datetime"] for r in records)
 
     start = start.replace(minute=(start.minute // 5) * 5, second=0, microsecond=0)
+
+    end = end.replace(second=0, microsecond=0)
 
     intervals = []
 
@@ -56,12 +60,20 @@ def interpolate(target_time, prev_record, next_record, variable):
     v1 = prev_record[variable]
     v2 = next_record[variable]
 
+    if v1 == "ND" or v2 == "ND":
+        return "ND"
+
     result = v1 + ((t - t1) / (t2 - t1)) * (v2 - v1)
 
     return round(result, 2)
 
 # Aplica las reglas de homogenización para un tiempo objetivo dado dos registros conocidos
 def apply_rules(target_time, prev_record, next_record, variable):
+
+    if variable in NON_INTERPOLABLE_VARIABLES:
+        if prev_record:
+            return prev_record[variable,"ND"]
+        return "ND"
 
     prev_diff = (minutes_difference(target_time, prev_record["datetime"]) if next_record else 999)
 
@@ -70,7 +82,7 @@ def apply_rules(target_time, prev_record, next_record, variable):
     if prev_diff < 5 and next_diff < 5:
         return interpolate(target_time, prev_record, next_record, variable)
     
-    if prev_diff < 2.5 and next_diff >= 5:
+    if prev_diff < 2.5 and next_diff > 5:
         return prev_record[variable]
     
     if prev_diff > 5 and next_diff < 2.5:
@@ -80,6 +92,8 @@ def apply_rules(target_time, prev_record, next_record, variable):
 
 def homegenize_data(records, variables):
     
+    records = sorted(records, key=lambda r: r["datetime"])
+
     results = []
 
     intervals = generate_5min_intervals(records)
