@@ -59,3 +59,21 @@ def interpolate(target_time, prev_record, next_record, variable):
     result = v1 + ((t - t1) / (t2 - t1)) * (v2 - v1)
 
     return round(result, 2)
+
+# Aplica las reglas de homogenización para un tiempo objetivo dado dos registros conocidos
+def apply_rules(target_time, prev_record, next_record, variable):
+
+    prev_diff = (minutes_difference(target_time, prev_record["datetime"]) if next_record else 999)
+
+    next_diff = (minutes_difference(target_time, next_record["datetime"]) if next_record else 999)
+
+    if prev_diff < 5 and next_diff < 5:
+        return interpolate(target_time, prev_record, next_record, variable)
+    
+    if prev_diff < 2.5 and next_diff >= 5:
+        return prev_record[variable]
+    
+    if prev_diff > 5 and next_diff < 2.5:
+        return next_record[variable]
+    
+    return "ND"
