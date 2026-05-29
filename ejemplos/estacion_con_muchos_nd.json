@@ -1,0 +1,17 @@
+{
+    "records": [
+        {"datetime": "2015-08-20T10:02:15", "temp": 22.5, "vel_viento": 1.5, "dir_viento": 120, "dir_rosa": "ESE", "presion": 588.3, "humedad": 55, "ppt_cincom": 0, "rad_solar": 650, "evt_cincom": 0.85},
+        {"datetime": "2015-08-20T10:06:42", "temp": 22.7, "vel_viento": 1.4, "dir_viento": 118, "dir_rosa": "ESE", "presion": 588.4, "humedad": 54, "ppt_cincom": 0, "rad_solar": 680, "evt_cincom": 0.88},
+        {"datetime": "2015-08-20T10:12:18", "temp": "ND", "vel_viento": "ND", "dir_viento": "ND", "dir_rosa": "ND", "presion": "ND", "humedad": "ND", "ppt_cincom": "ND", "rad_solar": "ND", "evt_cincom": "ND"},
+        {"datetime": "2015-08-20T10:18:55", "temp": 23.0, "vel_viento": 1.2, "dir_viento": 115, "dir_rosa": "ESE", "presion": 588.5, "humedad": 53, "ppt_cincom": 0, "rad_solar": 720, "evt_cincom": 0.92},
+        {"datetime": "2015-08-20T10:24:30", "temp": 23.1, "vel_viento": 1.1, "dir_viento": 112, "dir_rosa": "ESE", "presion": 588.5, "humedad": 52, "ppt_cincom": 0, "rad_solar": 750, "evt_cincom": 0.95},
+        {"datetime": "2015-08-20T10:32:00", "temp": "ND", "vel_viento": "ND", "dir_viento": "ND", "dir_rosa": "ND", "presion": "ND", "humedad": "ND", "ppt_cincom": "ND", "rad_solar": "ND", "evt_cincom": "ND"},
+        {"datetime": "2015-08-20T10:38:44", "temp": "ND", "vel_viento": "ND", "dir_viento": "ND", "dir_rosa": "ND", "presion": "ND", "humedad": "ND", "ppt_cincom": "ND", "rad_solar": "ND", "evt_cincom": "ND"},
+        {"datetime": "2015-08-20T10:44:12", "temp": 23.4, "vel_viento": 0.9, "dir_viento": 110, "dir_rosa": "ESE", "presion": 588.6, "humedad": 50, "ppt_cincom": 0, "rad_solar": 790, "evt_cincom": 0.98},
+        {"datetime": "2015-08-20T10:50:38", "temp": 23.5, "vel_viento": 0.8, "dir_viento": 108, "dir_rosa": "ESE", "presion": 588.6, "humedad": 49, "ppt_cincom": 0, "rad_solar": 810, "evt_cincom": 1.00},
+        {"datetime": "2015-08-20T10:58:22", "temp": "ND", "vel_viento": 0.7, "dir_viento": 105, "dir_rosa": "ESE", "presion": 588.7, "humedad": 48, "ppt_cincom": 0, "rad_solar": 830, "evt_cincom": 1.02},
+        {"datetime": "2015-08-20T11:04:50", "temp": 23.6, "vel_viento": "ND", "dir_viento": "ND", "dir_rosa": "ND", "presion": 588.7, "humedad": 48, "ppt_cincom": 0, "rad_solar": 845, "evt_cincom": 1.03},
+        {"datetime": "2015-08-20T11:10:26", "temp": 23.7, "vel_viento": 0.6, "dir_viento": 102, "dir_rosa": "ESE", "presion": 588.8, "humedad": 47, "ppt_cincom": 0, "rad_solar": 860, "evt_cincom": 1.05}
+    ],
+    "variables": ["temp", "vel_viento", "dir_viento", "dir_rosa", "presion", "humedad", "ppt_cincom", "rad_solar", "evt_cincom"]
+}
