@@ -1,0 +1,17 @@
+{
+    "records": [
+        {"datetime": "2015-11-05T18:00:12", "temp": 18.5, "vel_viento": 1.2, "dir_viento": 180, "dir_rosa": "S", "presion": 592.1, "humedad": 88, "ppt_cincom": 0, "rad_solar": 0, "evt_cincom": 0},
+        {"datetime": "2015-11-05T18:04:45", "temp": 18.3, "vel_viento": 1.0, "dir_viento": 175, "dir_rosa": "S", "presion": 592.3, "humedad": 89, "ppt_cincom": 0, "rad_solar": 0, "evt_cincom": 0},
+        {"datetime": "2015-11-05T18:08:30", "temp": 18.1, "vel_viento": 0.8, "dir_viento": 170, "dir_rosa": "SSE", "presion": 592.5, "humedad": 89, "ppt_cincom": 0, "rad_solar": 0, "evt_cincom": 0},
+        {"datetime": "2015-11-05T18:12:18", "temp": 17.9, "vel_viento": 0.5, "dir_viento": 168, "dir_rosa": "SSE", "presion": 592.7, "humedad": 90, "ppt_cincom": 0, "rad_solar": 0, "evt_cincom": 0},
+        {"datetime": "2015-11-05T18:16:55", "temp": 17.7, "vel_viento": 0.3, "dir_viento": 165, "dir_rosa": "SSE", "presion": 592.9, "humedad": 90, "ppt_cincom": 0, "rad_solar": 0, "evt_cincom": 0},
+        {"datetime": "2015-11-05T18:22:10", "temp": 17.5, "vel_viento": 0, "dir_viento": 160, "dir_rosa": "SSE", "presion": 593.2, "humedad": 91, "ppt_cincom": 0, "rad_solar": 0, "evt_cincom": 0},
+        {"datetime": "2015-11-05T18:26:33", "temp": 17.3, "vel_viento": 0, "dir_viento": 155, "dir_rosa": "SSE", "presion": 593.4, "humedad": 91, "ppt_cincom": 0, "rad_solar": 0, "evt_cincom": 0},
+        {"datetime": "2015-11-05T18:30:00", "temp": "ND", "vel_viento": "ND", "dir_viento": "ND", "dir_rosa": "ND", "presion": "ND", "humedad": "ND", "ppt_cincom": "ND", "rad_solar": "ND", "evt_cincom": "ND"},
+        {"datetime": "2015-11-05T18:33:22", "temp": 16.9, "vel_viento": 0, "dir_viento": 150, "dir_rosa": "SSE", "presion": 593.7, "humedad": 92, "ppt_cincom": 0, "rad_solar": 0, "evt_cincom": 0},
+        {"datetime": "2015-11-05T18:37:48", "temp": 16.7, "vel_viento": 0, "dir_viento": 148, "dir_rosa": "SSE", "presion": 593.9, "humedad": 92, "ppt_cincom": 0, "rad_solar": 0, "evt_cincom": 0},
+        {"datetime": "2015-11-05T18:42:15", "temp": 16.5, "vel_viento": 0, "dir_viento": 145, "dir_rosa": "SSE", "presion": 594.1, "humedad": 93, "ppt_cincom": 0, "rad_solar": 0, "evt_cincom": 0},
+        {"datetime": "2015-11-05T18:46:40", "temp": 16.3, "vel_viento": 0, "dir_viento": 140, "dir_rosa": "SE", "presion": 594.3, "humedad": 93, "ppt_cincom": 0, "rad_solar": 0, "evt_cincom": 0}
+    ],
+    "variables": ["temp", "vel_viento", "dir_viento", "dir_rosa", "presion", "humedad", "ppt_cincom", "rad_solar", "evt_cincom"]
+}
